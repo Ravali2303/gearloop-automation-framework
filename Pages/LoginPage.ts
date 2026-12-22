@@ -16,7 +16,7 @@ export class LoginPage extends Basepage {
     this.userinput=page.locator("#user-name");
     this.passwordinput=page.locator("#password");
     this.loginbutton=page.locator("#login-button");
-    this.Errormessage=page.locator(".error-button");
+    this.Errormessage=page.locator("[data-test='error']");
 
     }
 
